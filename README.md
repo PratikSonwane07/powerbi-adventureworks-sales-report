@@ -4,9 +4,9 @@ A 3-page interactive Power BI report on Microsoft’s AdventureWorks Sales sampl
 
 ## Screenshots
 
-![Sales Overview](page1.png)
-![Product Performance](page2.png)
-![Channel and Resellers](page3.png)
+![Sales Overview](Page1.png)
+![Product Performance](Page2.png)
+![Channel and Resellers](Page3.png)
 
 ## Pages
 
